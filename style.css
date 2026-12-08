@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+
+#Addnew {
+    display: flex;
+    justify-self: center;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: purple;
+    position: relative;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+
+
+.container {
+    overflow-x: hidden;
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    background-color: purple;
+    height: 100%;
+    width: 100%;
+}
+
+.video-parent {
+    background-color: rgb(43, 40, 40);
+    height: 25%;
+    border-radius: 10px;
+    margin: 5px 0 0 0;
+    width: 90%;
+    justify-self: center;
+    display: flex;
+    flex-direction: row;
+    /* justify-content:center ; */
+    align-items: center;
+}
+
+.video {
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.thumbnail-image {
+    margin: 0 0 0 15px;
+    height: 110px;
+    width: 200px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(images/Thumbnail.webp);
+    border-radius: 13px;
+    position: relative;
+    justify-content: flex-end;
+    align-items: flex-end;
+    display: flex;
+
+}
+
+.thumbnail-image span {
+    position: absolute;
+    margin: 0 5px 5px 0;
+    background-color: black;
+    color: white;
+    opacity: 0.80;
+    width: 45px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.big-text-side p {
+    font-size: 24px;
+    margin: 0;
+    color: white;
+}
+
+.text-parent {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+}
+
+.small-text-side ul {
+    padding: 0;
+    gap: 25px;
+    display: flex;
+    flex-direction: row;
+    color: rgb(172, 169, 169);
+}
+
+.small-text-side .channel {
+    list-style: none;
+}
