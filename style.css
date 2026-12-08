@@ -80,7 +80,7 @@ body {
 }
 
 .big-text-side p {
-    font-size: 24px;
+    font-size: 20px;
     margin: 0;
     color: white;
 }
@@ -102,3 +102,4 @@ body {
 .small-text-side .channel {
     list-style: none;
 }
+
